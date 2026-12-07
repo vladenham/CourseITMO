@@ -1,0 +1,14 @@
+ctranslate2==4.9.2
+matplotlib==3.10.9
+numpy==2.4.6
+protobuf==7.36.2
+PyMuPDF==2.2
+pymupdf4llm==2.2
+pysbd==0.3.4
+rapidfuzz==3.14.7
+requests==2.34.2
+scikit-learn==1.8.0
+sentencepiece==0.2.3
+tiktoken==0.14.0
+torch==2.11.0
+transformers==5.9.0
